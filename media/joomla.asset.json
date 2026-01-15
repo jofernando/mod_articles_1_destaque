@@ -1,0 +1,15 @@
+{
+  "$schema": "https://developer.joomla.org/schemas/json-schema/web_assets.json",
+  "name": "mod_articles_1_destaque",
+  "version": "1.0.1",
+  "description": "Este módulo mostra artigos em duas colunas, 1 coluna destacando 1 artigo e outra coluna mostrando os outros artigos",
+  "license": "GPL-2.0-or-later",
+  "assets": [
+    {
+      "name": "mod_articles_1_destaque.estilo",
+      "type": "style",
+      "uri": "mod_articles_1_destaque/estilo.css",
+      "version": "1.0.6"
+    }
+  ]
+}
